@@ -1,0 +1,23 @@
+nov. 27, 2025 2:13:13 PM io.github.tempjunior.exercicios.monitoralogs.MonitoradorDeLogs criaTarefa
+ADVERTÊNCIA: Tarefa Estudar Java criada na data: 27/11/2025 no horario: 14:13
+nov. 27, 2025 2:13:13 PM io.github.tempjunior.exercicios.monitoralogs.MonitoradorDeLogs criaTarefa
+INFORMAÇÕES: Esse log não será armarzenado por causa do nível de log definido.
+[2025-11-27 14:18:19] [WARNING] Tarefa Estudar Java criada na data: 27/11/2025 no horario: 14:18
+[2025-11-27 14:18:19] [INFO ] Esse log não será armarzenado por causa do nível de log definido.
+[2025-11-27 15:55:57] [WARNING] Tarefa Estudar Java criada na data: 27/11/2025 no horario: 15:55
+[2025-11-27 15:55:57] [INFO ] Esse log não será armarzenado por causa do nível de log definido.
+[2025-11-27 15:56:43] [WARNING] Tarefa Estudar Java criada na data: 27/11/2025 no horario: 15:56
+[2025-11-27 16:07:24] [WARNING] Tarefa Estudar Java criada na data: 27/11/2025 no horario: 16:07
+[2025-11-27 16:18:06] [WARNING] Tarefa Fazer API dos barbeiros criada na data: 27/11/2025 no horario: 16:18
+[2025-11-27 16:19:56] [WARNING] Tarefa Fazer API dos barbeiros criada na data: 27/11/2025 no horario: 16:19
+[2025-11-27 16:19:56] [WARNING] TAREFA FINALIZADA. A duração da tarefa foi de -9 horas e -25 minutos.
+[2025-11-27 16:23:52] [WARNING] Tarefa Fazer API dos barbeiros criada na data: 27/11/2025 no horario: 16:23
+[2025-11-27 16:23:52] [WARNING] TAREFA FINALIZADA. A duração da tarefa foi de -9 horas e -25 minutos.
+[2025-11-27 16:26:22] [WARNING] Tarefa Fazer API dos barbeiros criada na data: 27/11/2025 no horario: 16:26
+[2025-11-27 16:26:22] [WARNING] TAREFA FINALIZADA. A duração da tarefa foi de -9 horas e -25 minutos.
+[2025-11-27 16:28:18] [WARNING] Tarefa Fazer API dos barbeiros criada na data: 27/11/2025 no horario: 16:28
+[2025-11-27 16:28:18] [WARNING] TAREFA FINALIZADA. A duração da tarefa foi de 14 horas e 35 minutos.
+[2025-11-27 16:48:00] [WARNING] Tarefa Fazer API dos barbeiros criada na data: 27/11/2025 no horario: 16:48
+[2025-11-27 16:48:00] [WARNING] A tarefa Fazer API dos barbeiros tem prazo até o dia12/12/2025.
+[2025-11-27 16:48:00] [WARNING] Faltam 15 dias para o fim do prazo da tarefa.
+[2025-11-27 16:48:00] [WARNING] TAREFA FINALIZADA. A duração da tarefa foi de 14 horas e 35 minutos.
